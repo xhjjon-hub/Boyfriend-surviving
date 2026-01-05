@@ -1,0 +1,7 @@
+{
+  "name": "Boyfriend Rescue Kit",
+  "description": "An AI-powered relationship assistant helping boyfriends reconcile with their partners using multimodal inputs and tailored advice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
